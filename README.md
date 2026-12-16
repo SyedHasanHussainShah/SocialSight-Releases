@@ -55,7 +55,7 @@ uninstalling deletes the people saved in the app.
 ## Good to know
 
 - Face recognition runs on the phone.
-- **Expression cues** ("looks happy") are a computer's guess from a face, not a fact about how
+- **Expression cues** ("looks happy", "looks calm") are a computer's guess from a face, not a fact about how
   someone feels. Their model was trained on data licensed for **non-commercial research and
   education**, so this build is for research and education use only.
 - Please ask people before you save their face.
@@ -67,7 +67,13 @@ uninstalling deletes the people saved in the app.
   Its training data (CASIA-WebFace) has its own research-use terms.
 - Expressions: EmotiEffLib EfficientNet-B0, converted to int8 for this app
   ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) code; weights trained on AffectNet,
-  non-commercial research use)
+  non-commercial research use). Further trained for this app on:
+  - [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D)
+    ([Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/))
+  - UIBAIFED – Artificial Intelligence Facial Expression Dataset, Miquel Mascaró Oliver,
+    [doi:10.5281/zenodo.15181380](https://doi.org/10.5281/zenodo.15181380)
+    ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); pictures adapted for training)
+  - FER2013 pictures with [FER+](https://github.com/microsoft/FERPlus) labels (labels MIT licence)
 
 The SocialSight source code is not published here.
 
