@@ -6,6 +6,14 @@ The phone's camera finds faces, and the phone **says the names** of people the u
 This is a **final-year university project (FYP) beta**, not a commercial product.
 Do not rely on it for safety. It can miss people, and when it is unsure it says "Unknown".
 
+## Newest test version: 0.1.6
+
+**[Open the download and connect page](https://syedhasanhussainshah.github.io/SocialSight-Releases/)** on the Android phone.
+Both apps work together over any internet connection and connect with a 6-digit code.
+They are separate test apps and do not replace an older SocialSight app.
+
+The rest of this page also covers the older version 0.1.3.
+
 ## Which app do I need?
 
 | App | File | For whom |
@@ -48,7 +56,8 @@ uninstalling deletes the people saved in the app.
 ## What works on its own, and what does not
 
 - **User App, "Use without family": works on its own.** No account or server is needed.
-- **Family App and family sync: need the family's own SocialSight server.**
+- **Version 0.1.6: Family App and family sync work over the internet.** The server is already set in the apps.
+- **Version 0.1.3 and older: Family App and family sync need the family's own SocialSight server.**
   The server is not public and is not part of this download. Without a reachable server you
   cannot sign in, create the family circle or sync people.
 
