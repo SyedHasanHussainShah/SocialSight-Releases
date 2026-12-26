@@ -6,7 +6,7 @@ The phone's camera finds faces, and the phone **says the names** of people the u
 This is a **final-year university project (FYP) beta**, not a commercial product.
 Do not rely on it for safety. It can miss people, and when it is unsure it says "Unknown".
 
-## Newest test version: 0.1.6
+## Newest test version: 0.1.7
 
 **[Open the download and connect page](https://syedhasanhussainshah.github.io/SocialSight-Releases/)** on the Android phone.
 Both apps work together over any internet connection and connect with a 6-digit code.
